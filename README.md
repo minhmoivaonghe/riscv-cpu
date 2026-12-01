@@ -1,39 +1,63 @@
-# RISC-V CPU
+# RISC-V CPU (RV32I, Multi-Cycle)
 
-Thiết kế CPU RISC-V [RV32I, pipeline X tầng / single-cycle] bằng Verilog/SystemVerilog, kiểm tra bằng testbench tự động so sánh với đáp án tham chiếu.
+A multi-cycle RV32I CPU written in SystemVerilog, built as a learning project in digital design and verification. Every test is checked automatically against a golden model: a custom C++ model for basic R-type, and [Spike](https://github.com/riscv-software-src/riscv-isa-sim) for the rest.
 
-## Cấu trúc thư mục
+## Highlights
 
-| Thư mục | Nội dung |
+- Implements the RV32I base ISA (all instructions except FENCE/ECALL/EBREAK)
+- Self-checking testbenches with PASS/FAIL reports
+- Runs real C++ programs compiled to RISC-V machine code
+- Bug log with root-cause analysis: [BUGS.md](BUGS.md)
+
+## Supported Instructions
+
+| Type | Instructions |
 |---|---|
-| `rtl/` | Mã nguồn thiết kế CPU |
-| `tb/` | Testbench và testbench tự kiểm tra (self-checking) |
-| `model/` | Chương trình C++ tạo đáp án tham chiếu |
-| `data/input/` | Chương trình/lệnh đầu vào cho CPU |
-| `data/expected/` | File đáp án mong đợi (kết quả, PC) |
-| `sim/` | Script mô phỏng ModelSim |
+| R-type | `ADD SUB AND OR XOR SLL SRL SRA SLT SLTU` |
+| I-type | `ADDI ANDI ORI XORI SLLI SRLI SRAI SLTI SLTIU` |
+| Load / Store | `LB LH LW LBU LHU` / `SB SH SW` |
+| Branch | `BEQ BNE BLT BGE BLTU BGEU` |
+| Jump / Upper | `JAL JALR` / `LUI AUIPC` |
 
-## Tính năng
+## Design
 
-- Tập lệnh hỗ trợ: [liệt kê, ví dụ: R-type, I-type, load/store, branch, jump]
-- [Xử lý hazard / forwarding nếu có]
-- Tự động so sánh kết quả mô phỏng với đáp án
+FSM: `DECODE → (EXECUTE for loads | SMEM for stores) → WRITE`
 
-## Cách chạy
+Most instructions take 2 cycles; loads and stores take 3.
 
-1. Tạo đáp án tham chiếu:
-   ```
-   g++ model/ittm.cpp -o ittm
-   ./ittm
-   ```
-2. Mô phỏng bằng ModelSim: mở ModelSim, `cd` vào thư mục gốc project rồi chạy script trong `sim/` sử dụng file `modelmsim` dán từng lệnh chạy nó trong script.
-3. Xem kết quả PASS/FAIL trong cửa sổ Transcript.
+| Module | Role |
+|---|---|
+| `hehe` | Top level: FSM, register file, PC |
+| `decoder` / `immcheck` | Instruction field and immediate decoding |
+| `alu` | Arithmetic, logic, shift, and compare |
+| `ittm` / `ram_mem` | Instruction ROM (64 KB) / data RAM (1 KB, byte/half/word) |
 
-## Công cụ
+## Verification
 
-- ModelSim [13.1]
-- g++ (để biên dịch chương trình tạo đáp án)
+1. Write a test program (assembly or C++) and compile it to hex.
+2. Generate expected results with the C++ model (R-type) or Spike (everything else).
+3. Simulate in ModelSim. The testbench compares the CPU's results with the expected values. For C++ programs, it checks the return value in `x10`.
 
-## Tác giả
+Tests live in `data/`, one folder per category: `rtype`, `load_s_type_test`, `branch_test`, `c++`, `error`.
 
-Đỗ Thành Minh ([@minhmoivaonghe](https://github.com/minhmoivaonghe))
+## How to Run
+
+```bash
+g++ model/ittm.cpp -o ittm && ./ittm      # R-type reference results
+```
+
+1. Set the test path in `$readmemh` (in `ittm` and `ram_mem`).
+2. In ModelSim, `cd` to the project root and run the script in `sim/`.
+3. Check PASS/FAIL in the Transcript.
+
+**Tools:** ModelSim, g++, Spike, RISC-V GNU toolchain
+
+## What I Learned
+
+- Aligning FSM control signals with the data they depend on. See Bug #2 in [BUGS.md](BUGS.md).
+- Checking the architectural result (write-back data) instead of internal signals. See Bug #1.
+- Building a golden-model verification flow, and moving from a custom model to Spike as the ISA grew.
+
+## Author
+
+Đỗ Thành Minh ([@minhmoivaonghe](https://github.com/minhmoivaonghe)), Computer Engineering (IC Design),IUH
