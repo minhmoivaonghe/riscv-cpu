@@ -1,0 +1,20 @@
+1 đầu vào input rtype gồm :
++ rs1, rs2, rd, oppcode, funct3, funct7;
+có thể là cùng một thanh ghi, có thể chỉ khác nhau một bit, funct3, funct7 có thể nằm ngoài spec;
+
+2. Đầu ra: nó thay đổi gì?
++ thay đổi rd 
+
+3. các nhánh quyết định có bao nhiêu kết quả khác
++funct3 funct7 quyết định opcode - tính toán
+
+4. Phép tính bên trong: tính bằng gì, có thể sai ở đâu?
++xét alu và test các trường hợp biên 
+
+5. Thời gian và thứ tự: trước và sau nó là gì?
++ghi vào một thanh ghi rồi lệnh sau sử dụng thanh ghi đó tính toán 
+
+6.Trạng thái: nó đi qua những state nào?
++ đi qua đủ các state
+7. Đầu vào bất hợp lệ: nếu dùng sai thì sao?
++ cho oppcode lạ, địa chỉ lẻ, địa chỉ ngoài vùng nhớ. yêu cầu sử lý thiết kế khôgn được treo và làm hỏng các trạng thái khác
