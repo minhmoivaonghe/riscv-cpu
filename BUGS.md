@@ -71,3 +71,60 @@ Avoid driving a write enable combinationally from FSM state when the data or add
 
 ---
 
+## Bug #3 — `addi` decoded as `sub` when `funct7[5] = 1`
+
+| Field | Detail |
+|---|---|
+| **Component** | Design (ALU control decode) |
+| **Affected instructions** | I-type arithmetic (`addi`) |
+| **Severity** | High: wrong results for valid instructions |
+| **Status** | Fixed |
+
+### Symptom
+After extending the core from R-type to I-type, `addi x1, x2, 1024` produced a wrong result. It behaved like a subtraction instead of an addition.
+
+### Root cause
+`alu_op` was decoded from `funct3` and `funct7[5]` only, which is correct for R-type but not for I-type:
+
+```verilog
+wire [3:0] alu_op = (funct3 == 3'b000) ? (funct7[5] ? ALU_SUB : ALU_ADD) : ...
+```
+
+I-type has no `sub`, and for I-type instructions the `funct7` field is just the upper bits of the immediate. The immediate `1024` (`0x400`) sets bit 30 of the instruction, which is the same bit as `funct7[5]`. The decoder therefore saw `funct7[5] = 1` and selected `ALU_SUB` for `addi`.
+
+### Fix
+Only treat `funct7[5]` as a SUB selector for R-type instructions, using an `is_rtype` flag:
+
+```verilog
+wire [3:0] alu_op = (funct3 == 3'b000) ? ((is_rtype && funct7[5]) ? ALU_SUB : ALU_ADD) : ...
+```
+
+### Lesson
+When reusing decode logic for a new instruction format, check which instruction fields are still opcode bits and which have become immediate bits. Note that `funct7[5]` also matters for `srai`/`srli`, so the `is_rtype` condition will need revisiting when shift-immediate is added.
+
+---
+
+## Bug #4 — Testbench answer index (`j`) drifted on `rd = x0` instructions
+
+| Field | Detail |
+|---|---|
+| **Component** | Testbench |
+| **Affected instructions** | Any instruction with `rd = x0` (e.g. `add x0, x13, x23` = `01768033`) |
+| **Severity** | Medium: false WB failures from the offending instruction onward |
+| **Status** | Fixed |
+
+### Symptom
+After a certain instruction, every following WB comparison failed even though the core's results were correct.
+
+### Root cause
+Spike leaves the answer blank for instructions that do not write a register (`rd = x0`), so `answers.txt` has no entry for them. The testbench still incremented `j` (the index into `answers.txt`) for these instructions, so `j` ran ahead of the real answers and every later comparison used the wrong expected value. The bug was in the testbench, not the design.
+
+### Fix
+Only advance `j` when the instruction actually writes a register:
+
+```verilog
+if (!dut.is_branch && !dut.is_stype && dut.rd != 0) j = j + 1;
+```
+
+### Lesson
+When the comparison data drifts, first check that the testbench counts exactly the instructions that have a reference answer, before suspecting the DUT.
