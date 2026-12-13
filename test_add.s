@@ -1,35 +1,39 @@
 .globl _start
 _start:
-addi x1, x0, -1
-addi x2, x0, 2047
-addi x3, x0, 0
-addi x4, x0, -1410
-addi x5, x0, -739
-addi x6, x0, -1746
-addi x7, x0, 509
-addi x8, x0, -1
-addi x9, x0, 1
-addi x10, x0, -2048
-addi x11, x0, 1
+addi x1, x0, 0
+addi x2, x0, -1
+addi x3, x0, -1
+addi x4, x0, -2048
+addi x5, x0, 0
+addi x6, x0, -2048
+addi x7, x0, 0
+addi x8, x0, 2047
+addi x9, x0, 1080
+addi x10, x0, 1
+addi x11, x0, 189
 addi x12, x0, 2047
-addi x13, x0, -2048
-addi x14, x0, -2048
-addi x15, x0, 0
-addi x16, x0, 1
-addi x17, x0, -2048
-addi x18, x0, 1
-addi x19, x0, 0
-addi x20, x0, -2048
-addi x21, x0, 1
-addi x22, x0, -2048
+addi x13, x0, -1
+addi x14, x0, -1459
+addi x15, x0, -2048
+addi x16, x0, 2047
+addi x17, x0, 1
+addi x18, x0, 0
+addi x19, x0, 2047
+addi x20, x0, -1
+addi x21, x0, -2048
+addi x22, x0, -1
 addi x23, x0, 1
 addi x24, x0, 2047
 addi x25, x0, -2048
-addi x26, x0, -2048
-addi x27, x0, 0
-addi x28, x0, -1
-addi x29, x0, 0
-addi x30, x0, -2048
+addi x26, x0, 0
+addi x27, x0, 787
+addi x28, x0, 1
+addi x29, x0, -2048
+addi x30, x0, 2047
+jal x31, .+4
+addi x31, x31, 2047
+addi x31, x31, 2047
+addi x31, x31, 2
 sw x0, 0(x31)
 sw x0, 4(x31)
 sw x0, 8(x31)
@@ -94,704 +98,704 @@ sw x0, 240(x31)
 sw x0, 244(x31)
 sw x0, 248(x31)
 sw x0, 252(x31)
-sh x5, 150(x31)
-lh x17, 238(x31)
-or x28, x2, x28
-lhu x8, 144(x31)
-xori x0, x6, 0
-andi x3, x2, 2047
-andi x23, x16, 1
-and x20, x27, x4
-sw x20, 56(x31)
-xori x6, x26, -1708
-sb x4, 238(x31)
-addi x18, x7, -1
-lh x2, 210(x31)
-lhu x21, 210(x31)
-sb x7, 219(x31)
-sh x18, 4(x31)
-ori x18, x15, 1
-lw x2, 76(x31)
-lhu x25, 240(x31)
-lh x9, 94(x31)
-and x17, x11, x8
-sh x20, 148(x31)
-sh x4, 114(x31)
-addi x8, x10, 2047
-xor x16, x16, x18
-add x6, x3, x29
-sub x22, x25, x14
-and x7, x12, x21
-and x8, x24, x29
-ori x25, x21, -2048
-xori x11, x3, 1
-lh x10, 198(x31)
-sw x19, 80(x31)
-lhu x25, 234(x31)
-lbu x26, 85(x31)
-lb x20, 6(x31)
-lhu x12, 78(x31)
-or x14, x5, x15
-lbu x1, 22(x31)
-andi x0, x3, 2047
-lbu x15, 67(x31)
-lb x7, 15(x31)
-sw x10, 92(x31)
-lh x13, 196(x31)
-sb x5, 219(x31)
-lw x2, 228(x31)
-and x8, x22, x19
-lbu x1, 26(x31)
-lw x10, 108(x31)
-andi x11, x2, 2047
-sb x25, 158(x31)
-ori x21, x11, 0
-sh x29, 172(x31)
-xori x20, x28, 1
-lh x26, 168(x31)
-lhu x16, 222(x31)
-addi x29, x4, 0
-and x20, x4, x4
-and x22, x13, x2
-sb x3, 151(x31)
-xor x8, x1, x15
-and x9, x29, x22
-ori x7, x15, -1
-sw x18, 192(x31)
-andi x26, x28, 0
-or x20, x28, x3
-sh x9, 10(x31)
-lbu x22, 204(x31)
-addi x21, x26, -2048
-sh x23, 206(x31)
-lb x29, 94(x31)
-ori x1, x16, -1
-lbu x16, 146(x31)
-andi x13, x17, -1
-lb x10, 185(x31)
-andi x29, x9, -1857
-sb x11, 108(x31)
-or x23, x21, x23
-lhu x14, 176(x31)
-sb x19, 4(x31)
-add x21, x0, x29
-xor x16, x25, x26
-andi x5, x14, -1
-lbu x11, 90(x31)
-xor x17, x12, x21
-xor x17, x21, x19
-xori x3, x13, 1
-andi x12, x8, -2048
-andi x10, x5, 563
-addi x21, x7, -2048
-lh x15, 44(x31)
-ori x25, x1, 0
-sub x5, x6, x9
-lb x27, 123(x31)
-xor x11, x2, x19
-xori x9, x6, 770
-sub x28, x8, x29
-addi x13, x26, -1402
-lhu x19, 84(x31)
-lw x17, 136(x31)
-lb x19, 20(x31)
-lw x6, 52(x31)
-lw x10, 16(x31)
-lhu x18, 68(x31)
-sw x14, 180(x31)
-add x10, x16, x25
-xor x14, x17, x6
-andi x11, x17, 1
-xori x13, x5, 0
-xor x20, x15, x16
-sw x25, 24(x31)
-lh x22, 148(x31)
-ori x22, x12, -2048
-lh x18, 120(x31)
-and x5, x20, x24
-sb x12, 68(x31)
-andi x18, x20, -802
-sh x14, 66(x31)
-sw x21, 244(x31)
-or x20, x22, x12
-or x28, x1, x21
-lhu x6, 22(x31)
-sb x4, 183(x31)
-sb x0, 66(x31)
-lh x29, 194(x31)
-sh x8, 124(x31)
-sb x7, 234(x31)
-addi x27, x21, 2047
-lw x19, 220(x31)
-sw x11, 172(x31)
-sw x20, 128(x31)
-lbu x21, 233(x31)
-lb x20, 126(x31)
-lw x17, 212(x31)
-sub x13, x23, x6
-lh x26, 70(x31)
-sb x23, 179(x31)
-sw x12, 52(x31)
-or x26, x13, x12
-lbu x23, 241(x31)
-andi x4, x10, 1909
-sb x12, 66(x31)
-sh x14, 142(x31)
-xor x15, x21, x7
-lb x20, 242(x31)
-sb x18, 218(x31)
-lbu x29, 195(x31)
-add x27, x28, x17
-andi x12, x17, 0
-sh x4, 232(x31)
-xori x2, x24, 1
-and x29, x21, x18
-add x7, x9, x0
-addi x7, x21, -1
-xor x22, x22, x20
-add x12, x26, x2
-addi x12, x23, -1
-add x4, x19, x7
-lh x6, 222(x31)
-lb x5, 140(x31)
-xori x29, x15, 59
-ori x27, x22, -2048
-add x6, x13, x5
-sh x3, 228(x31)
-sb x12, 147(x31)
-sub x4, x15, x1
-lh x24, 234(x31)
-xori x0, x16, -2048
-addi x29, x24, -2048
-lh x24, 168(x31)
-addi x22, x19, 1
-xori x2, x0, 2047
-ori x3, x11, 2047
-or x4, x7, x27
-xori x9, x27, -1
-lhu x3, 214(x31)
-ori x11, x24, 2047
-lb x15, 45(x31)
-lh x1, 246(x31)
-lb x26, 135(x31)
-lw x16, 204(x31)
-xor x25, x7, x28
-sub x10, x18, x5
-ori x3, x19, -2048
-add x16, x5, x6
-sb x2, 242(x31)
-xor x2, x1, x5
-lw x10, 112(x31)
-xori x10, x1, 1
-xor x9, x26, x16
-sw x14, 40(x31)
-xori x26, x6, -2048
-sh x14, 66(x31)
-sw x26, 32(x31)
-sb x8, 252(x31)
-sb x28, 214(x31)
-and x27, x23, x28
-sh x3, 232(x31)
-sw x13, 148(x31)
-xori x24, x9, -1
-ori x16, x15, -1
-lhu x28, 222(x31)
-xor x21, x5, x25
-lhu x28, 202(x31)
-addi x20, x14, 0
-lhu x7, 12(x31)
-sh x8, 46(x31)
-and x19, x4, x19
-andi x20, x10, 2047
-or x13, x2, x24
-or x19, x2, x1
-lh x23, 50(x31)
-sh x11, 122(x31)
-lbu x28, 156(x31)
-sh x2, 0(x31)
-lw x6, 12(x31)
-sub x9, x13, x6
-sub x4, x20, x8
-sh x0, 2(x31)
-sub x23, x25, x9
-xor x15, x25, x19
-add x12, x13, x24
-sub x4, x28, x16
-sh x21, 178(x31)
-sw x5, 0(x31)
-lbu x21, 3(x31)
-sh x16, 240(x31)
-sh x12, 18(x31)
-sb x6, 23(x31)
-xor x4, x23, x21
-lh x22, 166(x31)
-lh x12, 28(x31)
-lb x21, 249(x31)
-lw x27, 12(x31)
-and x10, x25, x29
-lh x4, 136(x31)
-addi x2, x20, -2048
-sub x22, x6, x25
-andi x4, x23, -338
-add x23, x2, x16
-sb x18, 66(x31)
-lb x19, 220(x31)
-lhu x2, 176(x31)
-sub x7, x10, x4
-andi x0, x6, 1899
-sw x4, 252(x31)
-sub x13, x1, x15
-lh x20, 250(x31)
-xori x7, x23, 0
-andi x27, x4, 1
-lhu x7, 16(x31)
-ori x7, x27, 0
-sb x6, 94(x31)
-lw x17, 160(x31)
-ori x0, x13, -1
-sw x12, 248(x31)
-sb x20, 84(x31)
-lh x29, 198(x31)
-or x7, x11, x10
-sb x13, 7(x31)
-addi x27, x6, 2047
-or x1, x20, x28
-andi x25, x13, 104
-or x29, x13, x15
-sub x18, x28, x24
-sb x4, 141(x31)
-sb x20, 183(x31)
-sb x7, 33(x31)
-xori x15, x1, -1
-sw x29, 20(x31)
-ori x10, x17, -1
-xori x14, x22, 1
-addi x11, x13, -395
-and x14, x16, x20
-lh x1, 112(x31)
-xori x10, x11, 1
-addi x6, x26, -2048
-xori x15, x20, 1
-ori x21, x0, 2047
-sw x7, 0(x31)
-lb x28, 181(x31)
-sh x2, 160(x31)
-ori x16, x9, -2048
-sh x29, 228(x31)
-sw x2, 172(x31)
-lhu x5, 184(x31)
-sb x15, 80(x31)
-addi x6, x0, -2048
-sh x16, 134(x31)
-sb x12, 109(x31)
-sb x14, 5(x31)
-sw x23, 16(x31)
-addi x7, x16, 1359
-andi x0, x29, 2047
-sw x25, 8(x31)
-ori x24, x2, 0
-sb x28, 24(x31)
-or x14, x2, x9
-lw x4, 164(x31)
-lw x27, 168(x31)
-and x8, x10, x20
-sh x25, 186(x31)
-sh x14, 58(x31)
-addi x24, x12, -1
-sw x15, 68(x31)
-sub x20, x20, x6
-lhu x28, 90(x31)
-sh x23, 156(x31)
-xor x2, x22, x0
-xor x11, x13, x1
-sh x18, 188(x31)
-lw x23, 248(x31)
-sb x5, 169(x31)
-andi x20, x16, 0
-and x16, x3, x28
-add x13, x25, x5
-lh x3, 64(x31)
-lw x0, 104(x31)
-or x28, x21, x18
-addi x1, x1, -1
-sb x28, 73(x31)
-add x4, x15, x29
-and x16, x24, x10
-lw x7, 244(x31)
-xor x0, x0, x12
-sb x22, 105(x31)
-sub x0, x21, x21
-lh x5, 2(x31)
-lb x10, 148(x31)
-sb x12, 193(x31)
-sub x28, x8, x0
-sh x25, 216(x31)
-sb x28, 90(x31)
-lb x28, 83(x31)
-sw x16, 208(x31)
-sh x20, 96(x31)
-xor x6, x6, x15
-sh x11, 76(x31)
-lb x11, 250(x31)
-xor x15, x8, x17
-sw x9, 176(x31)
-lb x27, 229(x31)
-sub x18, x26, x28
-andi x6, x2, 935
-sh x18, 234(x31)
-lhu x10, 170(x31)
-lbu x25, 24(x31)
-sh x28, 154(x31)
-xor x11, x7, x11
-lb x22, 248(x31)
-sb x13, 47(x31)
-xor x5, x20, x25
-sh x1, 94(x31)
-lh x14, 110(x31)
-sb x5, 14(x31)
-lw x13, 196(x31)
-addi x5, x6, 1
-lw x22, 116(x31)
-xori x11, x5, 0
-sb x26, 81(x31)
-andi x28, x1, 2047
-lb x15, 62(x31)
-xor x0, x27, x12
-or x13, x11, x25
-lw x5, 36(x31)
-sw x7, 40(x31)
-sh x11, 176(x31)
-lh x25, 246(x31)
-lh x9, 36(x31)
-sb x16, 48(x31)
-sb x3, 117(x31)
-sh x23, 96(x31)
-sw x21, 28(x31)
-lb x11, 157(x31)
-lbu x29, 31(x31)
-lhu x11, 8(x31)
-xori x7, x29, -228
-addi x16, x5, -2048
-xori x27, x20, -2048
-ori x1, x6, -2048
-ori x10, x24, 2047
-addi x6, x2, 2047
-xori x15, x25, 1941
-lhu x25, 122(x31)
-or x24, x0, x0
-add x25, x12, x2
-addi x20, x7, 0
-sw x7, 12(x31)
-xor x28, x12, x26
-sb x9, 129(x31)
-sh x4, 0(x31)
-sw x20, 88(x31)
-sw x3, 72(x31)
-sw x9, 24(x31)
-sw x26, 232(x31)
-sub x11, x16, x16
-sw x0, 20(x31)
-sw x5, 120(x31)
-and x19, x8, x24
-xori x0, x12, -2029
-lw x23, 168(x31)
-sh x22, 134(x31)
-sb x11, 159(x31)
-or x18, x9, x24
-lb x6, 214(x31)
-sh x0, 96(x31)
-lw x16, 80(x31)
-lhu x19, 206(x31)
-sub x6, x27, x14
-lw x28, 232(x31)
-xor x3, x15, x24
-lbu x23, 152(x31)
-xor x11, x17, x20
-add x4, x0, x13
-addi x11, x21, -299
-sh x27, 238(x31)
-sw x20, 72(x31)
-sb x2, 125(x31)
-lw x3, 24(x31)
-xor x18, x0, x20
-andi x3, x26, 2047
-lhu x9, 70(x31)
-sh x5, 136(x31)
-xor x9, x11, x23
-lh x19, 172(x31)
-andi x23, x19, -1492
-lbu x21, 32(x31)
-sub x15, x1, x2
-sw x22, 224(x31)
-xori x12, x18, 1
-andi x15, x4, 0
-lhu x20, 14(x31)
-ori x23, x3, -2048
-add x4, x27, x16
-addi x24, x20, 2047
-andi x20, x2, -1
-sh x18, 208(x31)
-xori x3, x17, 561
-addi x0, x7, 1
-lhu x28, 234(x31)
-lbu x29, 158(x31)
-lhu x12, 42(x31)
-lh x20, 34(x31)
-andi x0, x8, 1023
-lw x19, 148(x31)
-sb x2, 42(x31)
-ori x3, x16, 1
-sb x9, 162(x31)
-andi x21, x10, -1
-sub x18, x15, x1
-and x15, x11, x19
-addi x2, x21, 1
-or x18, x5, x25
-sb x4, 218(x31)
-sub x3, x25, x5
-xori x7, x14, -407
-lbu x26, 172(x31)
-xori x5, x22, 2047
-lbu x10, 221(x31)
-sw x10, 120(x31)
-lbu x11, 191(x31)
-and x15, x13, x14
-ori x20, x18, 2047
-andi x22, x3, -1
-sh x29, 226(x31)
-addi x7, x8, -1052
-lb x24, 152(x31)
-and x9, x16, x18
-lbu x22, 246(x31)
-lbu x19, 161(x31)
-xor x27, x15, x14
-and x2, x0, x13
-sb x20, 209(x31)
-sw x28, 100(x31)
-sw x7, 188(x31)
-lbu x8, 156(x31)
-or x20, x6, x8
-sub x15, x18, x22
-sw x5, 156(x31)
-and x18, x29, x6
-ori x5, x17, -1
-sw x1, 180(x31)
-andi x15, x17, 2047
-and x15, x18, x18
-and x28, x25, x28
-andi x8, x24, -2048
-lbu x6, 116(x31)
-sub x8, x4, x24
-or x20, x2, x11
-xori x25, x23, 1030
-lb x7, 226(x31)
-or x18, x25, x23
-and x28, x10, x26
-lh x0, 58(x31)
-ori x28, x27, 2047
-add x10, x28, x1
-lb x29, 237(x31)
-lb x8, 213(x31)
-sb x29, 171(x31)
-andi x10, x3, 1
-lh x2, 98(x31)
-sb x24, 44(x31)
-lh x2, 110(x31)
-lb x14, 155(x31)
-andi x29, x4, -2048
-sh x10, 182(x31)
-lh x1, 72(x31)
-add x24, x0, x23
-sh x19, 14(x31)
-sw x11, 48(x31)
-sb x15, 250(x31)
-add x23, x8, x28
-sb x12, 165(x31)
-addi x25, x16, 2047
-sub x3, x16, x18
-lb x28, 117(x31)
-xori x23, x25, -2048
-lb x21, 239(x31)
-sb x1, 211(x31)
-sh x10, 172(x31)
-lhu x14, 152(x31)
-lw x4, 32(x31)
-lb x19, 58(x31)
-andi x23, x4, 2047
-sub x25, x4, x2
-and x25, x18, x7
-xor x29, x12, x13
-ori x11, x26, 2047
-or x28, x12, x9
-xori x2, x28, -2048
-lw x11, 232(x31)
-addi x15, x25, -1
-addi x18, x20, -1
-lbu x3, 87(x31)
-sh x15, 226(x31)
-lbu x15, 76(x31)
-xor x23, x1, x10
-sb x20, 83(x31)
-xori x8, x13, 0
-sw x7, 16(x31)
-addi x19, x21, 1
-add x6, x23, x17
-ori x15, x29, 2047
-sub x0, x6, x29
-sb x14, 173(x31)
-lh x12, 74(x31)
-sh x6, 66(x31)
-add x3, x4, x28
-sb x3, 93(x31)
-lb x27, 191(x31)
-sh x28, 72(x31)
-xori x24, x1, 1
-or x13, x6, x25
-lb x10, 6(x31)
-sb x22, 47(x31)
-lbu x16, 119(x31)
-addi x21, x2, -1
-sub x10, x21, x26
-xori x22, x12, -2048
-sh x3, 186(x31)
-lh x25, 252(x31)
-sub x3, x19, x18
-sh x11, 236(x31)
-sb x22, 119(x31)
-andi x12, x22, 0
-sw x3, 76(x31)
-sb x12, 157(x31)
-xor x15, x10, x14
-xori x28, x4, 0
-andi x19, x26, 0
-sw x2, 220(x31)
-lw x18, 152(x31)
-addi x20, x29, 2047
-addi x13, x12, 2047
-xor x8, x26, x22
-addi x23, x15, 1
-andi x2, x23, 1
-and x19, x26, x8
-andi x16, x20, 0
-or x21, x6, x26
-xori x28, x25, 167
-andi x13, x21, -1
-add x27, x13, x28
-ori x3, x0, 2037
+and x13, x9, x28
+sh x9, 60(x31)
+lw x26, 108(x31)
+lhu x19, 6(x31)
+lhu x8, 160(x31)
+sb x14, 128(x31)
+sb x16, 3(x31)
+and x8, x28, x18
+lb x0, 92(x31)
+or x2, x28, x16
+and x4, x5, x26
+xori x0, x13, 1255
+xor x19, x14, x11
+sw x19, 172(x31)
+lh x28, 108(x31)
+lhu x23, 88(x31)
+sw x23, 252(x31)
+sw x25, 200(x31)
+ori x10, x29, 0
+andi x24, x21, 0
+ori x27, x10, -2048
+and x21, x26, x7
+xori x24, x2, -2048
+xor x29, x1, x15
+or x12, x10, x27
+addi x19, x6, 1
+xor x2, x20, x7
+lw x10, 124(x31)
+sw x29, 160(x31)
+or x1, x28, x13
+lb x7, 87(x31)
+add x28, x0, x2
+lw x14, 216(x31)
+ori x19, x25, 0
+addi x14, x18, 0
+sw x19, 156(x31)
+and x2, x20, x23
+andi x23, x11, 0
+sub x27, x16, x18
+addi x8, x14, -2048
+lbu x2, 16(x31)
+ori x28, x5, 0
+sw x19, 196(x31)
+sw x23, 112(x31)
+sb x18, 24(x31)
+lbu x20, 65(x31)
+or x9, x4, x17
+lb x6, 181(x31)
+lhu x19, 172(x31)
+lbu x11, 174(x31)
+lh x20, 172(x31)
+sh x16, 8(x31)
+xor x26, x5, x25
+lh x27, 62(x31)
+lh x26, 232(x31)
+or x7, x4, x9
 addi x5, x21, -1
-sub x3, x15, x20
-lhu x28, 44(x31)
-sb x28, 75(x31)
-andi x19, x12, 1920
-lhu x12, 168(x31)
-sb x26, 189(x31)
-xori x14, x26, -1
-or x27, x23, x1
-lbu x1, 117(x31)
-or x6, x10, x4
-sub x18, x25, x18
-lhu x5, 104(x31)
-sw x12, 180(x31)
-lh x11, 162(x31)
-sw x21, 208(x31)
-ori x22, x25, -1
-xori x13, x10, -2048
-lbu x15, 190(x31)
-lw x10, 32(x31)
-sw x18, 132(x31)
-lh x11, 40(x31)
-sb x22, 14(x31)
-lw x6, 200(x31)
-sb x7, 174(x31)
-lbu x26, 94(x31)
-xori x19, x10, -117
-lb x19, 13(x31)
-andi x11, x13, 1
-xori x18, x4, -1899
-andi x20, x3, -969
-lh x13, 204(x31)
-and x13, x3, x25
-add x20, x4, x2
-sh x20, 152(x31)
-sb x4, 8(x31)
-xor x24, x18, x5
-lb x4, 141(x31)
-ori x21, x7, 1500
-sub x17, x25, x5
-add x17, x3, x25
-xor x1, x20, x5
-and x11, x0, x21
-lb x19, 104(x31)
-sh x21, 126(x31)
-andi x3, x5, -2048
-xori x21, x9, 0
-or x11, x14, x25
-lbu x24, 229(x31)
-sb x7, 219(x31)
-sb x9, 151(x31)
-xori x12, x16, 0
-sh x3, 214(x31)
-add x27, x7, x22
-lh x25, 54(x31)
-sw x12, 184(x31)
-xori x17, x28, 0
-sw x12, 152(x31)
-addi x16, x14, -2048
-sh x7, 244(x31)
-sb x27, 158(x31)
-lhu x5, 244(x31)
-lhu x17, 24(x31)
-xori x3, x23, 1165
-sb x22, 42(x31)
-sb x23, 39(x31)
-or x26, x9, x19
-ori x28, x19, -882
-ori x3, x6, 0
-lb x28, 18(x31)
-sh x7, 198(x31)
-add x2, x20, x12
-add x13, x20, x9
-add x27, x12, x24
-lw x5, 132(x31)
-and x13, x28, x8
-ori x19, x24, -2048
-addi x15, x22, -1
-lhu x20, 114(x31)
-ori x28, x13, -2048
-lbu x2, 191(x31)
-xori x17, x4, 0
-sb x1, 205(x31)
-ori x9, x19, 2047
-lbu x28, 120(x31)
-lw x3, 96(x31)
-lhu x27, 254(x31)
-sw x1, 16(x31)
-sb x7, 177(x31)
-sh x15, 66(x31)
-ori x24, x12, 0
-andi x26, x19, 2047
-lh x10, 142(x31)
-sh x1, 162(x31)
-sub x6, x19, x16
-andi x11, x26, -2048
-sh x24, 192(x31)
-andi x14, x25, -1555
-add x1, x22, x17
-or x14, x10, x8
-add x27, x24, x20
-ori x15, x20, 1
-add x21, x27, x14
-sb x18, 117(x31)
-addi x12, x14, 0
-lh x23, 22(x31)
-add x0, x20, x5
-ori x4, x14, -2048
-addi x5, x22, 0
-sw x7, 156(x31)
-addi x24, x19, 1
-xor x10, x12, x5
-lb x29, 8(x31)
-sh x15, 198(x31)
-andi x26, x17, -2048
-lbu x22, 183(x31)
+sub x7, x1, x25
+lhu x6, 70(x31)
+lbu x21, 156(x31)
+andi x12, x16, -1
+sb x21, 57(x31)
+sw x18, 0(x31)
+sb x2, 143(x31)
+sb x12, 12(x31)
+sb x6, 213(x31)
+lb x6, 46(x31)
+and x14, x12, x26
+add x4, x10, x28
+xori x24, x27, -1
+xor x9, x0, x21
+sh x5, 246(x31)
+sub x6, x18, x9
+or x18, x5, x5
+sb x11, 127(x31)
+lbu x12, 53(x31)
+xor x11, x18, x18
+lbu x3, 243(x31)
+or x19, x20, x13
+andi x11, x16, -724
+sb x25, 120(x31)
+xori x19, x25, 1021
+xor x14, x13, x12
+lb x25, 227(x31)
+sub x12, x2, x13
+andi x13, x27, 0
+lh x17, 140(x31)
+sw x20, 112(x31)
+xori x27, x23, 2047
+xori x19, x18, -1301
+addi x7, x28, 1
+xori x5, x6, 19
+sh x1, 140(x31)
+sw x0, 44(x31)
+lh x5, 212(x31)
+lb x18, 0(x31)
+sh x1, 86(x31)
+add x25, x7, x11
+lw x13, 24(x31)
+lbu x19, 74(x31)
+ori x7, x10, 1
+and x26, x23, x14
+andi x16, x20, 1
+sh x2, 20(x31)
+sh x20, 36(x31)
+or x18, x1, x22
+lhu x3, 118(x31)
+lbu x18, 254(x31)
+xor x1, x24, x19
+sub x26, x4, x4
+xori x27, x10, 0
+addi x11, x21, 2047
+add x11, x11, x10
+lh x21, 204(x31)
+ori x4, x19, 2047
+sub x8, x1, x29
+sw x25, 212(x31)
+add x11, x21, x6
+andi x1, x21, 2047
+xori x7, x15, 0
+and x19, x29, x14
+addi x23, x18, -1362
+lb x10, 28(x31)
+or x7, x5, x0
+or x17, x21, x11
+lhu x28, 112(x31)
+and x5, x29, x27
+sh x24, 84(x31)
+xori x12, x17, 2047
+lbu x5, 187(x31)
+xori x15, x23, -2048
+addi x15, x12, -1
+lhu x5, 132(x31)
+lb x22, 108(x31)
+sb x11, 139(x31)
+andi x13, x11, -1
+xori x28, x16, 2047
+sh x9, 158(x31)
+lhu x18, 242(x31)
+sw x24, 240(x31)
+add x22, x3, x1
+sh x12, 168(x31)
+or x16, x25, x3
+sh x25, 160(x31)
+and x23, x24, x15
+xori x16, x15, 2047
+sub x8, x4, x7
+and x22, x23, x24
+xor x16, x3, x15
+addi x3, x29, 0
+sh x2, 84(x31)
+lw x14, 112(x31)
+lhu x25, 126(x31)
+andi x1, x10, 0
+sub x15, x14, x0
+add x28, x6, x23
+andi x21, x28, -1164
+lhu x14, 208(x31)
+add x19, x27, x8
+and x17, x27, x1
+lh x18, 96(x31)
+sb x1, 18(x31)
+lw x11, 216(x31)
+lhu x17, 200(x31)
+lw x24, 168(x31)
+lb x7, 25(x31)
+sh x15, 136(x31)
+sb x14, 66(x31)
+add x13, x7, x17
+sw x23, 200(x31)
+or x29, x7, x26
+or x27, x3, x5
+xori x25, x15, -1
+lw x29, 140(x31)
+sw x7, 48(x31)
+sw x3, 188(x31)
+sh x6, 238(x31)
+sb x2, 135(x31)
+lhu x24, 190(x31)
+lw x27, 152(x31)
+ori x8, x14, 1
+sw x25, 228(x31)
+sb x24, 33(x31)
+xori x11, x14, -1
+sw x14, 76(x31)
+xor x25, x2, x4
+lhu x15, 236(x31)
+sb x24, 8(x31)
+sw x4, 236(x31)
+add x2, x21, x27
+or x15, x2, x18
+lbu x2, 229(x31)
+and x18, x29, x20
+sw x21, 80(x31)
+sw x25, 100(x31)
+addi x7, x20, 2047
+xori x3, x28, 0
+sub x8, x24, x26
+xor x3, x4, x27
+andi x26, x18, 256
+sub x29, x5, x9
+lh x16, 36(x31)
+lw x8, 16(x31)
+lb x12, 246(x31)
+ori x16, x22, 0
+lb x25, 40(x31)
+sb x10, 201(x31)
+and x18, x5, x16
+add x22, x14, x9
+lb x26, 137(x31)
+sh x25, 136(x31)
+lhu x18, 52(x31)
+lhu x29, 200(x31)
+sh x2, 134(x31)
+addi x13, x29, -2048
+ori x7, x3, 1
+ori x24, x29, 1868
+xori x7, x28, 0
+xor x0, x0, x29
+sb x23, 55(x31)
+lbu x26, 70(x31)
+sh x25, 14(x31)
+addi x18, x17, -1332
+sb x17, 206(x31)
+sb x14, 142(x31)
+lb x19, 110(x31)
+sb x15, 234(x31)
+sw x4, 88(x31)
+xori x12, x16, 2047
+or x17, x21, x8
+lhu x22, 20(x31)
+lh x3, 6(x31)
+lhu x21, 86(x31)
+and x17, x27, x10
+sw x22, 216(x31)
+xor x29, x13, x13
+sw x10, 236(x31)
+sh x14, 170(x31)
+xor x7, x17, x1
+lw x18, 136(x31)
+sw x28, 148(x31)
+ori x8, x23, -1
+or x19, x27, x29
+add x22, x27, x16
+lh x4, 174(x31)
+lhu x4, 52(x31)
+lhu x7, 160(x31)
+lw x6, 64(x31)
+lbu x26, 18(x31)
+lh x27, 14(x31)
+sh x14, 216(x31)
+lb x18, 246(x31)
+sh x15, 154(x31)
+xori x13, x22, 0
+ori x1, x14, -250
+lw x28, 20(x31)
+sh x26, 74(x31)
+andi x8, x16, -2048
+andi x1, x18, -1
+xori x8, x28, -1
+sb x4, 197(x31)
+sh x1, 214(x31)
+andi x19, x8, 1419
+and x25, x7, x5
+lh x19, 76(x31)
+sb x22, 52(x31)
+xori x2, x20, -2048
+sh x15, 2(x31)
+addi x5, x22, 2047
+sb x15, 37(x31)
+xor x26, x27, x17
+addi x24, x25, 0
+or x19, x3, x28
+lb x23, 187(x31)
+sub x18, x14, x28
+sw x29, 12(x31)
+sw x4, 20(x31)
+addi x14, x6, -2048
+ori x3, x8, -2048
+xori x0, x6, 755
+sh x4, 192(x31)
+sb x4, 31(x31)
+lhu x22, 2(x31)
+ori x29, x0, -2048
+ori x8, x8, 2047
+xori x8, x12, 2047
+sb x4, 18(x31)
+lw x8, 148(x31)
+lbu x28, 100(x31)
+sb x6, 250(x31)
+lh x29, 70(x31)
+sw x27, 192(x31)
+addi x21, x10, 2047
+lb x11, 63(x31)
+add x20, x17, x27
+or x22, x27, x14
+xori x12, x20, 0
+lb x16, 244(x31)
+sb x7, 6(x31)
+lh x8, 58(x31)
+xori x14, x7, -1092
+or x0, x20, x14
+andi x22, x18, -2048
+lb x26, 169(x31)
+lh x13, 64(x31)
+ori x29, x7, -1
+addi x28, x12, 1
+ori x6, x29, 1
+sw x9, 92(x31)
+addi x2, x28, 2047
+lw x15, 56(x31)
+sh x29, 226(x31)
+addi x17, x7, 0
+sub x19, x27, x16
+xor x25, x16, x28
+sh x1, 206(x31)
+addi x9, x8, 2047
+lw x19, 208(x31)
+lh x19, 96(x31)
+sub x10, x14, x19
+addi x27, x7, 2047
+sh x3, 12(x31)
+and x6, x24, x20
+add x24, x5, x5
+lh x14, 208(x31)
+xori x5, x22, -1
+lb x28, 151(x31)
+xori x21, x12, -2048
+sub x19, x27, x2
+lhu x16, 224(x31)
+ori x21, x19, 1
+sw x26, 108(x31)
+sb x26, 186(x31)
+lh x18, 194(x31)
+or x20, x2, x11
+addi x29, x29, -1
+sh x20, 44(x31)
+xor x22, x18, x1
+sb x20, 81(x31)
+xor x9, x10, x23
+andi x21, x11, -1
+sb x13, 171(x31)
+lbu x7, 96(x31)
+addi x10, x22, -1
+and x24, x24, x17
+sb x2, 63(x31)
+lh x1, 198(x31)
+sb x7, 249(x31)
+sh x11, 208(x31)
+lhu x8, 114(x31)
+sb x0, 100(x31)
+ori x13, x1, 1
+lbu x27, 96(x31)
+lw x29, 200(x31)
+sw x27, 160(x31)
+andi x3, x14, -1
+xori x29, x23, 2047
+and x11, x0, x28
+or x13, x8, x21
+add x1, x25, x12
+lhu x20, 116(x31)
+andi x4, x24, 1
+xori x19, x10, 1164
+lw x0, 44(x31)
+lw x10, 36(x31)
+lbu x10, 147(x31)
+lh x14, 198(x31)
+sw x9, 180(x31)
+lh x26, 132(x31)
+ori x26, x2, 1
+and x15, x3, x14
+ori x28, x20, -1
+lbu x18, 71(x31)
+xor x28, x13, x24
+sb x13, 168(x31)
+sw x23, 144(x31)
+sh x25, 222(x31)
+sub x24, x11, x22
+andi x24, x4, 0
+xor x4, x21, x24
+andi x14, x1, 1
+sb x28, 249(x31)
+lb x17, 134(x31)
+lbu x12, 89(x31)
+sb x11, 189(x31)
+sub x6, x14, x24
+lhu x9, 162(x31)
+sw x10, 76(x31)
+lw x16, 140(x31)
+sb x19, 78(x31)
+andi x5, x27, -2048
+addi x13, x7, -2048
+sw x29, 204(x31)
+sb x4, 9(x31)
+sub x5, x28, x28
+sb x2, 133(x31)
+addi x0, x6, 1
+lbu x2, 221(x31)
+sb x7, 64(x31)
+sw x8, 4(x31)
+add x12, x25, x18
+sw x19, 44(x31)
+xori x18, x0, -201
+addi x6, x11, -1
+xor x1, x24, x16
+add x29, x6, x26
+xori x0, x23, 0
+or x27, x16, x22
+lbu x24, 95(x31)
+sub x21, x13, x27
+sh x16, 72(x31)
+and x2, x2, x26
+sh x25, 62(x31)
+sh x20, 122(x31)
+xori x21, x14, -2048
+sub x10, x14, x6
+lhu x23, 100(x31)
+sw x13, 232(x31)
+sw x23, 48(x31)
+xori x3, x5, -2048
+sub x25, x20, x9
+xor x17, x15, x3
+addi x8, x3, -2048
+xor x2, x9, x7
+lhu x10, 178(x31)
+lh x4, 92(x31)
+sb x23, 62(x31)
+andi x14, x22, 2047
+xori x18, x10, -2048
+lw x26, 108(x31)
+sub x7, x24, x20
+andi x2, x6, -1016
+xor x20, x1, x4
+add x2, x6, x21
+xori x3, x24, 0
+sh x13, 10(x31)
+lb x7, 188(x31)
+sh x13, 244(x31)
+addi x25, x12, 2047
+xor x19, x27, x9
+lb x20, 90(x31)
+add x23, x17, x21
+lh x28, 204(x31)
+andi x14, x29, 404
+lh x1, 20(x31)
+sb x1, 111(x31)
+or x29, x22, x4
+lhu x18, 170(x31)
+sh x22, 16(x31)
+xor x10, x17, x21
+xor x1, x28, x10
+lhu x12, 214(x31)
+lbu x22, 149(x31)
+sub x15, x22, x19
+sub x0, x2, x3
+ori x7, x29, 0
+lbu x7, 101(x31)
+xor x5, x9, x22
+ori x26, x15, -1
+andi x23, x27, -1
+sb x20, 111(x31)
+sw x2, 196(x31)
+andi x3, x5, 1
+ori x1, x15, 0
+sw x27, 232(x31)
+lw x18, 124(x31)
+lb x1, 187(x31)
+or x18, x22, x0
+lw x4, 112(x31)
+lhu x10, 160(x31)
+andi x24, x29, -2048
+sh x9, 214(x31)
+sh x18, 172(x31)
+ori x5, x10, -619
+sh x2, 250(x31)
+lbu x12, 67(x31)
+add x16, x20, x19
+and x9, x8, x11
+lhu x12, 186(x31)
+sb x6, 136(x31)
+addi x14, x7, 0
+ori x23, x17, 0
+addi x17, x18, 1
+xor x20, x9, x12
+ori x4, x21, 2047
+sw x16, 128(x31)
+lh x3, 148(x31)
+xori x0, x27, 1
+sw x15, 208(x31)
+addi x27, x27, -1
+xor x16, x26, x19
+sw x20, 56(x31)
+andi x12, x6, -1
+lhu x4, 212(x31)
+xori x24, x3, 1
+sw x15, 44(x31)
+xor x25, x13, x17
+addi x6, x10, -2048
+addi x0, x2, -1
+ori x11, x0, 0
+sw x25, 80(x31)
+ori x24, x22, 1
+addi x22, x18, 0
+lb x5, 122(x31)
+sh x9, 90(x31)
+lb x15, 190(x31)
+addi x6, x28, -2048
+xori x21, x15, 0
+andi x11, x8, 2047
+sub x12, x27, x19
+ori x16, x16, 1231
+ori x14, x25, -2048
+lhu x0, 166(x31)
+lb x11, 74(x31)
+sw x11, 92(x31)
+addi x19, x29, 97
+addi x26, x27, 2047
+sw x6, 36(x31)
+ori x2, x24, -92
+sub x10, x12, x23
+sub x12, x29, x7
+sub x2, x29, x12
+and x9, x29, x5
+sb x8, 166(x31)
+andi x21, x13, -2048
+xori x9, x6, -1233
+xori x10, x25, 2047
+xori x27, x15, -1
+and x6, x21, x11
+xor x24, x2, x23
+andi x18, x1, 2047
+sw x9, 220(x31)
+andi x29, x8, 0
+lw x26, 220(x31)
+sb x0, 62(x31)
+sh x3, 66(x31)
+addi x7, x18, 1
+sb x1, 1(x31)
+sw x17, 200(x31)
+andi x8, x3, -1
+xori x17, x14, -2048
+lb x21, 23(x31)
+lw x1, 52(x31)
+sw x18, 160(x31)
+lw x7, 28(x31)
+sh x24, 132(x31)
+xor x15, x12, x9
+addi x4, x1, 1
+or x22, x29, x8
+ori x3, x26, 1
+andi x6, x12, -668
+ori x28, x23, 0
+addi x21, x12, -1
+sb x0, 7(x31)
+sb x1, 0(x31)
+addi x4, x12, 2047
+and x4, x13, x26
+andi x23, x8, 1099
+xori x29, x9, 0
+sb x17, 64(x31)
+lbu x9, 59(x31)
+sh x13, 204(x31)
+lb x0, 124(x31)
+sw x27, 64(x31)
+sw x13, 212(x31)
+sh x19, 84(x31)
+ori x6, x15, 0
+sh x0, 92(x31)
+addi x23, x11, -1
+lb x5, 47(x31)
+lw x27, 152(x31)
+and x25, x9, x24
+xor x1, x26, x7
+sb x15, 247(x31)
+lh x3, 154(x31)
+xor x2, x4, x16
+andi x3, x13, 0
+lbu x20, 30(x31)
+ori x22, x21, -2048
+ori x7, x0, -360
+sh x17, 202(x31)
+sub x18, x11, x11
+lhu x15, 230(x31)
+ori x13, x14, 1
+sw x15, 16(x31)
+andi x11, x8, 2047
+andi x0, x9, -1973
+lhu x9, 224(x31)
+lw x7, 220(x31)
+andi x7, x27, 2047
+add x2, x10, x26
+and x0, x26, x11
+sw x24, 84(x31)
+sb x16, 166(x31)
+or x24, x7, x6
+lbu x15, 249(x31)
+andi x3, x7, -2048
+lb x8, 57(x31)
+sb x16, 71(x31)
+sub x12, x20, x25
+xori x0, x25, 2047
+ori x21, x2, 0
+xori x17, x22, 2047
+sh x18, 186(x31)
+add x12, x4, x0
+sb x22, 96(x31)
+sh x14, 70(x31)
+sw x8, 96(x31)
+lw x5, 84(x31)
+sw x27, 228(x31)
+xor x13, x26, x9
+andi x6, x21, -1
+ori x17, x17, -2048
+lw x19, 184(x31)
+add x2, x20, x11
+andi x15, x5, -2048
+lhu x14, 68(x31)
+sh x6, 202(x31)
+sw x25, 36(x31)
+addi x22, x23, -2048
+sw x1, 240(x31)
+addi x3, x13, -227
+sh x11, 164(x31)
+xor x8, x17, x5
+lb x29, 211(x31)
+sw x0, 148(x31)
+lhu x2, 232(x31)
+sh x25, 56(x31)
+addi x11, x28, 0
+ori x6, x23, -1
+lbu x10, 163(x31)
+sub x28, x12, x11
+xor x27, x14, x26
+sb x9, 184(x31)
+lw x1, 32(x31)
+sub x16, x9, x25
+andi x26, x17, -1
+lbu x6, 103(x31)
+sw x14, 140(x31)
+sh x23, 146(x31)
+sw x10, 48(x31)
+lh x16, 134(x31)
+lh x6, 242(x31)
+ori x12, x5, -2048
+or x9, x27, x16
+ori x1, x5, 1179
+sub x21, x16, x29
+or x29, x20, x8
+xori x9, x9, 0
+xor x18, x27, x1
+sb x15, 217(x31)
+lw x10, 128(x31)
+lhu x15, 210(x31)
+andi x16, x24, -1
+ori x12, x6, 1
+and x24, x3, x8
+addi x21, x22, -1782
+sw x27, 128(x31)
+lbu x4, 224(x31)
+and x29, x25, x15
+add x11, x13, x10
+sh x18, 52(x31)
+xor x27, x8, x27
+add x10, x1, x10
+sh x5, 132(x31)
+xor x17, x16, x0
+sub x15, x22, x23
+lb x5, 127(x31)
+sw x5, 148(x31)
+sub x0, x15, x24
+lb x24, 73(x31)
+ori x2, x13, 2047
+lbu x15, 74(x31)
+ori x25, x5, -2048
+ori x28, x15, 2047
+sh x10, 210(x31)
+addi x1, x29, 798
+lb x2, 40(x31)
+lbu x8, 197(x31)
+sb x12, 180(x31)
+sb x23, 35(x31)
+add x22, x2, x19
+sub x18, x25, x21
+sub x17, x9, x25
+sb x13, 205(x31)
+lh x9, 80(x31)
+add x20, x18, x14
+xor x26, x12, x29
+lh x20, 70(x31)
+sw x19, 144(x31)
+sh x28, 226(x31)
+lb x25, 71(x31)
+and x24, x1, x16
+sh x16, 174(x31)
+xor x1, x9, x3
+lw x10, 92(x31)
+xor x9, x24, x8
+lbu x20, 80(x31)
+sub x22, x15, x10
+sw x10, 112(x31)
 end: jal x0, end
