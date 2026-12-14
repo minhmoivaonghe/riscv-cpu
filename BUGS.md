@@ -128,3 +128,13 @@ if (!dut.is_branch && !dut.is_stype && dut.rd != 0) j = j + 1;
 
 ### Lesson
 When the comparison data drifts, first check that the testbench counts exactly the instructions that have a reference answer, before suspecting the DUT.
+
+## BUG-005: Address offset mismatch between Spike and core (0x8000xxxx vs 0x0000xxxx)
+
+- **Symptom:** Instructions that write an address-derived value to a register (`jal`, `auipc`, and `addi` chains built on them) produce `0x8000xxxx` in `answers.txt`, while the core produces `0x0000xxxx` (e.g. x31 = `0x8000080F` vs `0x0000080F`). PCs in `exp_pc.txt` match because the base is already subtracted.
+- **Root cause:** Spike loads the program at `0x80000000`, while the core resets PC to `0x0`. The core is correct; only the base address differs.
+- **Tried, did not work:** `-m0x0:0x10000 --pc=0x0` fails with `devices at [0, 1000) and [0, 10000) overlap`, because it collides with Spike's boot ROM at `0x1000`.
+- **Fix:** In `split.py`, subtract `BASE` (`0x80000000`) from any register write value in `[BASE, BASE + 1 MiB)`.
+- **Limitation:** A test that deliberately produces data of the form `0x8000xxxx` (e.g. `lui` loading `0x80000000`) will be wrongly adjusted.
+- **Cleaner alternative (not done yet):** Reset the core PC to `0x80000000` and remove the subtraction entirely.
+- **Status:** Resolved (workaround).
