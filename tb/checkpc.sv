@@ -2,10 +2,8 @@
 module tb;
     reg clock = 0;
     reg rst = 1;
-    reg [31:0] ittr [0:63];
-    reg [31:0] pcvalue[0:63];
-    reg [4:0] hehe;
-    reg [31:0] hihi;
+    reg [31:0] ittr [0:1023];
+    reg [31:0] pcvalue[0:1023];
 
     integer i = 0, n = 0, error = 0, j = 0 , i1;
 
@@ -17,8 +15,8 @@ module tb;
     always #5 clock <= !clock;
 
     initial begin
-            $readmemh("data/load_s_type_test/test2/answers.txt", ittr);
-            $readmemh("data/load_s_type_test/test2/exp_pc.txt", pcvalue);
+            $readmemh("data/test_add/answers.txt", ittr);
+            $readmemh("data/test_add/exp_pc.txt", pcvalue);
             #12 rst <= 0;
             for (i1 = 0; i1 < $size(pcvalue); i1 = i1 + 1)
                 if ((^pcvalue[i1]) !== 1'bx)
@@ -34,6 +32,7 @@ reg check_value;
         if (rst) begin
             check_en <= 0;
             i = 0;
+            j = 0;
         end
         else begin
             if  (dut.state === 3) begin
@@ -50,7 +49,7 @@ reg check_value;
                         error = error + 1;
                     end
                 end
-                if (!dut.is_branch && !dut.is_stype ) j = j + 1;
+                if (!dut.is_branch && !dut.is_stype && dut.rd != 0 ) j = j + 1;
                 i = i + 1;
                 if (i == n) begin
                     $display("test done with %d error", error);

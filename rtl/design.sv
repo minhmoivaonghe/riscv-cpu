@@ -5,11 +5,11 @@ module ittm (
 );
     reg [31:0] memory [0:16383];            // 64KB
 
-    initial $readmemh("data/load_s_type_test/test2/input.txt", memory);
+    initial $readmemh("data/test_add/input.txt", memory);
 
     assign instruction = memory[address >> 2];
 endmodule
-
+    
 
 // ram_mem: data memory, đọc đồng bộ, hỗ trợ LB/LH/LW/LBU/LHU và SB/SH/SW
 module ram_mem (
@@ -22,7 +22,7 @@ module ram_mem (
 );
     logic [31:0] mem [0:255];               // 1KB
 
-    initial $readmemh("data/load_s_type_test/test2/ram_init.txt", mem);
+    //initial $readmemh("data/load_s_type_test/test2/ram_init.txt", mem);
 
     wire [7:0]  idx   = addr[9:2];
     wire [31:0] rdata = mem[idx];

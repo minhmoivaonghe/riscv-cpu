@@ -30,7 +30,7 @@ addi x27, x0, 787
 addi x28, x0, 1
 addi x29, x0, -2048
 addi x30, x0, 2047
-jal x31, .+4
+jal x31, 4
 addi x31, x31, 2047
 addi x31, x31, 2047
 addi x31, x31, 2

@@ -1,5 +1,7 @@
 work/
-*.wlf
+obj_dir/
+sim.out
+coverage.dat
 transcript
-*.exe
-ittm
+vsim.wlf
+*.mpf

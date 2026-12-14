@@ -1,0 +1,4 @@
+*.sh text eol=lf
+*.txt text eol=lf
+*.s text eol=lf
+*.sv text eol=lf
