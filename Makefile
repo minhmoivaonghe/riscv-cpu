@@ -8,7 +8,7 @@ sim:
 > @mkdir -p results
 > iverilog -g2012 -s tb -o sim.out $(RTL) $(TB)
 > vvp sim.out | tee results/sim.log
-> @grep -q "with 0 error" results/sim.log && echo PASS || (echo FAIL; exit 1)
+> @grep -Eq 'with +0 error' results/sim.log && echo PASS || (echo FAIL; exit 1)
 
 cov:
 > @mkdir -p results
