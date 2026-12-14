@@ -153,9 +153,6 @@ Measured with Verilator on the `test_all` run (commit `<hash>`). The program has
 | Metric | Result |
 |---|---|
 | Line | 98.6% (136/138 points); 100% (136/136) excluding 2 unreachable `default` branches |
-| Branch | <__>% |
-| Toggle | <__>% |
-
 The two uncovered points are defensive `default` branches that no valid RV32I program can reach:
 
 - `alu`: `default: result = 32'b0;`. `alu_op` is only generated as 0..10, so values 11..15 never occur.
