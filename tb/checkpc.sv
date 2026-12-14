@@ -45,7 +45,7 @@ reg check_value;
                         error = error + 1;
                     end
                     if (dut.wb_data != ittr[j] && !dut.is_branch) begin
-                        $display("fail WB %d : %h result : %h", j, dut.wb_data, ittr[j]);
+                        $display("fail WB %d : %h result : %h    %d", j, dut.wb_data, ittr[j], dut.pc >> 2);
                         error = error + 1;
                     end
                 end
